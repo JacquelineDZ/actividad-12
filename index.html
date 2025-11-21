@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <main class="container">
+     <section class="formulario">
+        <h2>Alcancía Digital</h2>
+
+        <form id="agregarDinero">
+            <label>Agregar dinero:</label>
+            <select id="monto">
+                <option value="1">$1</option>
+                <option value="2">$2</option>
+                <option value="5">$5</option>
+                <option value="10">$10</option>
+                <option value="20">$20</option>
+                <option value="50">$50</option>
+                <option value="100">$100</option>
+                <option value="200">$200</option>
+                <option value="500">$500</option>
+            </select>
+
+            <input type="submit" value="Ahorrar">
+        </form>
+
+        <form id="retirarDinero">
+            <label>Retirar dinero:</label>
+            <input type="number" id="retiro" placeholder="Cantidad" required>
+            <input type="submit" value="Retirar">
+        </form>
+
+    </section>
+
+    <section class="resumen">
+        <h2>Resumen</h2>
+        <p id="resumen"></p>
+    </section>
+</main>
+    <script src="js/miScript.js"></script>
+    
+</body>
+</html>

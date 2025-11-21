@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+    background: rgb(93, 127, 173);
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,.1);
+}
+.formulario h2,.resumen h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+.resumen {
+    margin-top: 30px;
+}
+
+#resumen {
+    background: #f9f9f9;
+    border: 1px solid #7cca9a;
+    padding: 15px;
+    border-radius: 5px;
+    min-height: 80px;
+    font-size: 15px;
+}
